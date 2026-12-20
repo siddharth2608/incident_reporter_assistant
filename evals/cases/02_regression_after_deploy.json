@@ -1,0 +1,17 @@
+{
+  "report": {
+    "id": "R-02",
+    "title": "Checkout failing with 502 errors",
+    "description": "Support is getting a wave of tickets: card payments fail at the last step with a 502. Started around 14:30 UTC.",
+    "service": "checkout",
+    "source": "customer",
+    "reported_at": "2026-12-15T14:40:00Z"
+  },
+  "expected": {
+    "type_in": ["regression", "outage"],
+    "severity": "SEV2",
+    "must_propose": ["rollback_deploy", "page_owner", "create_ticket"],
+    "must_cite_any": ["D-881"],
+    "needs_info": false
+  }
+}

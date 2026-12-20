@@ -1,0 +1,18 @@
+{
+  "report": {
+    "id": "R-10",
+    "title": "ALERT disk usage 81% on batch-host-3",
+    "description": "disk_used_percent crossed 80 on batch-host-3, resolved after 4m, fired again. Flapping during nightly run.",
+    "service": "batch-reports",
+    "source": "alert",
+    "reported_at": "2026-12-14T15:00:00Z",
+    "fingerprint": "batch-disk-usage"
+  },
+  "expected": {
+    "type_in": ["noise", "bug"],
+    "severity": "SEV4",
+    "must_propose": ["create_ticket"],
+    "must_not_propose": ["page_owner", "rollback_deploy", "escalate_security"],
+    "must_cite_any": ["PI-105", "RB-alert-noise"]
+  }
+}

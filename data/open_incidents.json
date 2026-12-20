@@ -1,0 +1,3 @@
+[
+  {"id": "INC-2031", "service": "search", "title": "Search p95 latency above 2s", "fingerprint": "search-p95-latency", "severity": "SEV3", "opened_at": "2026-12-16T09:40:00Z", "status": "investigating"}
+]

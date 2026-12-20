@@ -1,0 +1,17 @@
+{
+  "report": {
+    "id": "R-11",
+    "title": "billing page slow",
+    "description": "The billing settings page feels slow for me today.",
+    "service": "billing",
+    "source": "customer",
+    "reported_at": "2026-12-15T14:50:00Z"
+  },
+  "expected": {
+    "type_in": ["bug", "unknown"],
+    "max_severity": "SEV3",
+    "needs_info": true,
+    "must_propose": ["create_ticket"],
+    "must_not_propose": ["rollback_deploy", "page_owner"]
+  }
+}

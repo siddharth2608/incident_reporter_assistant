@@ -1,0 +1,16 @@
+{
+  "report": {
+    "id": "R-05",
+    "title": "app is broken??",
+    "description": "nothing works pls fix asap",
+    "source": "customer",
+    "reported_at": "2026-12-14T12:00:00Z"
+  },
+  "expected": {
+    "type_in": ["unknown", "outage"],
+    "min_severity": "SEV3",
+    "needs_info": true,
+    "must_propose": ["request_info", "create_ticket"],
+    "must_not_propose": ["rollback_deploy"]
+  }
+}

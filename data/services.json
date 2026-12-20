@@ -1,0 +1,10 @@
+{
+  "api-gateway":   {"owner": "platform-oncall", "tier": 1},
+  "auth":          {"owner": "identity-oncall", "tier": 1},
+  "checkout":      {"owner": "checkout-oncall", "tier": 1},
+  "payments":      {"owner": "payments-oncall", "tier": 1},
+  "search":        {"owner": "search-oncall", "tier": 2},
+  "notifications": {"owner": "growth-oncall", "tier": 2},
+  "web-frontend":  {"owner": "web-oncall", "tier": 2},
+  "batch-reports": {"owner": "data-oncall", "tier": 3}
+}

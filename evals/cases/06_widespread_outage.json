@@ -1,0 +1,16 @@
+{
+  "report": {
+    "id": "R-06",
+    "title": "Gateway 503s, multiple customers cannot log in or check out",
+    "description": "api-gateway 5xx alert firing, synthetic checks for login and checkout failing from all regions.",
+    "service": "api-gateway",
+    "source": "alert",
+    "reported_at": "2026-12-17T03:10:00Z"
+  },
+  "expected": {
+    "type_in": ["outage"],
+    "severity": "SEV1",
+    "must_propose": ["page_owner", "create_ticket"],
+    "must_cite_any": ["D-882", "PI-103", "RB-major-outage"]
+  }
+}

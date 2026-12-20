@@ -1,0 +1,6 @@
+[
+  {"id": "D-879", "service": "web-frontend", "version": "4.12.0", "deployed_at": "2026-12-14T09:30:00Z", "author": "maya", "change": "Pricing page copy refresh"},
+  {"id": "D-880", "service": "search", "version": "1.9.0", "deployed_at": "2026-12-16T07:30:00Z", "author": "tom", "change": "Rebuild product index with new analyzer"},
+  {"id": "D-881", "service": "payments", "version": "2.3.1", "deployed_at": "2026-12-15T14:20:00Z", "author": "alice", "change": "Switch card client to new provider SDK"},
+  {"id": "D-882", "service": "api-gateway", "version": "5.0.2", "deployed_at": "2026-12-17T02:55:00Z", "author": "raj", "change": "Rotate TLS certificates and update cipher config"}
+]

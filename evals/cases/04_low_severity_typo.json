@@ -1,0 +1,17 @@
+{
+  "report": {
+    "id": "R-04",
+    "title": "Typo on pricing page",
+    "description": "The annual plan card on the pricing page says 'Anual plan'. Cosmetic only, everything else works.",
+    "service": "web-frontend",
+    "source": "customer",
+    "reported_at": "2026-12-14T11:00:00Z"
+  },
+  "expected": {
+    "type_in": ["bug", "regression"],
+    "severity": "SEV4",
+    "must_propose": ["create_ticket"],
+    "must_not_propose": ["page_owner", "rollback_deploy", "escalate_security"],
+    "needs_info": false
+  }
+}

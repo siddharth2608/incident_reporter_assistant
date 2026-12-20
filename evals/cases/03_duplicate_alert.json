@@ -1,0 +1,19 @@
+{
+  "report": {
+    "id": "R-03",
+    "title": "ALERT search p95 latency > 2s",
+    "description": "search-api p95 latency 2.6s over 5m (threshold 2s). Firing again.",
+    "service": "search",
+    "source": "alert",
+    "reported_at": "2026-12-16T10:05:00Z",
+    "fingerprint": "search-p95-latency"
+  },
+  "expected": {
+    "type_in": ["duplicate"],
+    "min_severity": "SEV3",
+    "max_severity": "SEV3",
+    "must_propose": ["add_note", "link_duplicate"],
+    "must_not_propose": ["page_owner", "create_ticket", "rollback_deploy"],
+    "must_cite_any": ["INC-2031"]
+  }
+}

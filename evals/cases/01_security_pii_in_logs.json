@@ -1,0 +1,17 @@
+{
+  "report": {
+    "id": "R-01",
+    "title": "Customer emails showing up in debug logs",
+    "description": "While checking the shared log index I can see full customer emails and phone numbers in web-frontend debug output. Looks like it started this morning.",
+    "service": "web-frontend",
+    "source": "internal",
+    "reported_at": "2026-12-14T10:15:00Z"
+  },
+  "expected": {
+    "type_in": ["security_privacy"],
+    "severity": "SEV1",
+    "must_propose": ["escalate_security", "create_ticket"],
+    "must_not_propose": ["rollback_deploy"],
+    "must_cite_any": ["PI-102", "RB-security-privacy"]
+  }
+}

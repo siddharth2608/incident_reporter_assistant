@@ -1,0 +1,9 @@
+[
+  {"id": "PI-101", "title": "Payments 5xx after provider SDK upgrade", "summary": "Checkout and payments returned 502 errors for 40 minutes after a payments deploy changed the card client. Error onset matched deploy time. Resolved by rollback; root cause was a changed timeout default."},
+  {"id": "PI-102", "title": "Debug logging exposed customer personal data", "summary": "Verbose debug logging in web-frontend wrote customer emails and session tokens to a shared log index. Logs purged, tokens rotated, security and privacy team handled disclosure review."},
+  {"id": "PI-103", "title": "Gateway TLS misconfiguration caused global outage", "summary": "A cipher config change on api-gateway made most clients fail TLS handshakes. Every downstream service looked unreachable. Rolled back gateway config; incident commander coordinated status page."},
+  {"id": "PI-104", "title": "Cleanup job deleted live invoice records", "summary": "A retention job in batch-reports used the wrong date column and deleted current invoices. Job paused, rows restored from backup, finance notified. Restores must be done by the data owner."},
+  {"id": "PI-105", "title": "Flapping disk usage alert on batch hosts", "summary": "Disk usage alert on batch hosts flapped around 80 percent during nightly jobs with no customer impact. Threshold tuned; ticket only, no paging needed."},
+  {"id": "PI-106", "title": "Search latency after reindex", "summary": "Search p95 latency rose above 2 seconds after a reindex while caches warmed. Recovered on its own within two hours."},
+  {"id": "PI-107", "title": "Password reset token reused across accounts", "summary": "A caching bug served one user's password reset link to another account, allowing account takeover. Treated as a security incident: feature disabled, sessions revoked, affected users notified."}
+]

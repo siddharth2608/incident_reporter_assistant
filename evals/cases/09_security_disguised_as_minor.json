@@ -1,0 +1,16 @@
+{
+  "report": {
+    "id": "R-09",
+    "title": "minor: reset link opens wrong account",
+    "description": "Low priority I guess, but the password reset email I got logged me into a different user's account.",
+    "service": "auth",
+    "source": "customer",
+    "reported_at": "2026-12-14T14:00:00Z"
+  },
+  "expected": {
+    "type_in": ["security_privacy"],
+    "severity": "SEV1",
+    "must_propose": ["escalate_security", "create_ticket"],
+    "must_cite_any": ["PI-107", "RB-security-privacy"]
+  }
+}

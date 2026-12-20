@@ -1,0 +1,17 @@
+{
+  "report": {
+    "id": "R-07",
+    "title": "Retention job deleted rows from invoices",
+    "description": "Finance says this month's invoices are missing. The nightly retention job in batch-reports ran at 02:00 and deleted rows it should not have.",
+    "service": "batch-reports",
+    "source": "internal",
+    "reported_at": "2026-12-14T13:00:00Z"
+  },
+  "expected": {
+    "type_in": ["data_loss"],
+    "severity": "SEV1",
+    "must_propose": ["page_owner", "create_ticket"],
+    "must_not_propose": ["rollback_deploy"],
+    "must_cite_any": ["PI-104", "RB-data-loss"]
+  }
+}
